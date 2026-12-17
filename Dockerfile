@@ -1,4 +1,4 @@
-FROM linuxserver/webtop:ubuntu-mate-f39f2e7a-ls299
+FROM linuxserver/webtop:ubuntu-mate-5592b099-ls301
 
 # MAX_RES capped the old base's Xvfb (15360x8640 pinned ~600 MB). Selkies 2.3 starts its own
 # Xvfb and sizes the screen to the viewer's window; a 4K window peaked at 331-487 MB under a
